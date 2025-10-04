@@ -1,0 +1,360 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id=1 tvg-name="Gemini TV HD" tvg-logo="http://103.27.48.83:3500/jtvimage/Gemini_TV_HD.png" tvg-language="Telugu" tvg-type="Entertainment" group-title="Telugu", Gemini TV HD
+https://livestream10.sunnxt.com/DolbyVision/GeminiTV_HDR/GeminiTV_HDR_Endpoints/GeminiTV-HDR10-IN-index.m3u8
+
+#EXTINF:-1 tvg-id=2 tvg-name="Gemini Movies HD" tvg-logo="http://103.27.48.83:3500/jtvimage/Gemini_Movies_HD.png" tvg-language="Telugu" tvg-type="Movies" group-title="Telugu", Gemini Movies HD
+http://103.27.48.83:3500/live/high/899.m3u8
+
+#EXTINF:-1 tvg-id=3 tvg-name="Gemini Comedy" tvg-logo="http://103.27.48.83:3500/jtvimage/Gemini_Comedy.png" tvg-language="Telugu" tvg-type="Entertainment" group-title="Telugu", Gemini Comedy
+http://103.27.48.83:3500/live/high/729.m3u8
+
+#EXTINF:-1 tvg-id=4 tvg-name="Gemini Life" tvg-logo="http://103.27.48.83:3500/jtvimage/Gemini_Life.png" tvg-language="Telugu" tvg-type="Movies" group-title="Telugu", Gemini Life
+http://103.27.48.83:3500/live/high/684.m3u8
+
+#EXTINF:-1 tvg-id=5 tvg-name="Gemini Music HD" tvg-logo="http://103.27.48.83:3500/jtvimage/Gemini_Music_HD.png" tvg-language="Telugu" tvg-type="Music" group-title="Telugu", Gemini Music HD
+http://103.27.48.83:3500/live/high/898.m3u8
+
+#EXTINF:-1 tvg-id=5 tvg-name="Etv HD" tvg-logo="https://tvschedule.today/_next/image?url=https%3A%2F%2Fjiotvimages.cdn.jio.com%2Fdare_images%2Fimages%2F200%2F-%2FETV_HD.png&w=128&q=75" tvg-language="Telugu" tvg-type="Music" group-title="Telugu", Etv HD
+https://d1rznlx03muoan.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_HD_H264_cloud_in/index.m3u8
+
+#EXTINF:-1 tvg-id=5 tvg-name="Etv Plus HD" tvg-logo="https://yt3.googleusercontent.com/UPkvghI52rLZl4cukVJpKTAi1y0qk6yPkw2uR0pI4bdEtxWqnXXU_wawCY4iK69BZng2wuAmJjk=s160-c-k-c0x00ffffff-no-rj" tvg-language="Telugu" tvg-type="Music" group-title="Telugu", Etv Plus HD
+https://d27tnkf60df3v4.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_PLUS_H264-3_cloud_in/index.m3u8
+
+#EXTINF:-1 tvg-id=4 tvg-name="ETV CINEMA" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/ETV_Cinema_HD.jpg/revision/latest?cb=20191115071911" tvg-language="Telugu" tvg-type="Movies" group-title="Telugu", Etv Cinema
+https://d1q7j6ha51ro6f.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264-3_cloud_in/index.m3u8
+
+#EXTINF:-1 tvg-id=4 tvg-name="Zee Telugu" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/Zee_Telugu.png" tvg-language="Telugu" tvg-type="Movies" group-title="Telugu", Zee Telugu 
+https://xzyvs.shop/zee5/index.m3u8?id=0-9-9z5383485
+
+#EXTINF:-1 tvg-id=4 tvg-name="zeecinemalu" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/01/Zee_Cinemalu_HD.png/revision/latest?cb=20180101032550" tvg-language="Telugu" tvg-type="Movies" group-title="Telugu", Zee Cinemalu HD
+https://xzyvs.shop/zee5/index.m3u8?id=0-9-zeecinemalu
+
+#EXTINF:-1 tvg-id=4 tvg-name="STAR MAA HD" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/6053.png" tvg-language="Telugu" tvg-type="Entertainment" group-title="Telugu", STAR MAA HD
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/6053.m3u8
+
+#EXTINF:-1 tvg-id="starmaamovieshd.in" tvg-name="STAR MAA MOVIES HD" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/6060.png" group-title="Telugu",STAR MAA MOVIES HD
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/6060.m3u8
+
+#EXTINF:-1 tvg-id=706 tvg-name="DD Saptagiri" tvg-logo="http://103.27.48.83:3500/jtvimage/DD_Saptagiri.png" tvg-language="Telugu" tvg-type="Entertainment" group-title="Telugu", DD Saptagiri
+http://103.27.48.83:3500/live/high/706.m3u8
+
+#EXTINF:-1 tvg-id=646 tvg-name="NTV" tvg-logo="http://103.27.48.83:3500/jtvimage/NTV.png" tvg-language="Telugu" tvg-type="News" group-title="News", NTV
+http://103.27.48.83:3500/live/high/646.m3u8
+
+#EXTINF:-1 tvg-id=5 tvg-name="Etv AP" tvg-logo="https://img.favpng.com/2/4/13/andhra-pradesh-etv-network-telugu-language-e-tv-television-channel-png-favpng-7Z0t2Q1xVrZK3NXAP3f55SDdH.jpg" tvg-language="Telugu" tvg-type="Music" group-title="News", Etv AP
+https://d14vo2b97spizt.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_AP_H264-3_cloud_in/index.m3u8
+
+#EXTINF:-1 tvg-id=664 tvg-name="Raj News Telugu" tvg-logo="http://103.27.48.83:3500/jtvimage/Raj_News_Telugu.png" tvg-language="Telugu" tvg-type="News" group-title="News", Raj News Telugu
+http://103.27.48.83:3500/live/high/664.m3u8
+
+#EXTINF:-1 tvg-id=665 tvg-name="HM TV" tvg-logo="http://103.27.48.83:3500/jtvimage/HM_TV.png" tvg-language="Telugu" tvg-type="News" group-title="News", HM TV
+http://103.27.48.83:3500/live/high/665.m3u8
+
+#EXTINF:-1 tvg-id=666 tvg-name="ABN Andhra Jyothi" tvg-logo="http://103.27.48.83:3500/jtvimage/ABN_Andhra_Jyothi.png" tvg-language="Telugu" tvg-type="News" group-title="News", ABN Andhra Jyothi
+http://103.27.48.83:3500/live/high/666.m3u8
+
+#EXTINF:-1 tvg-id=667 tvg-name="T News" tvg-logo="http://103.27.48.83:3500/jtvimage/T_News.png" tvg-language="Telugu" tvg-type="News" group-title="News", T News
+http://103.27.48.83:3500/live/high/667.m3u8
+
+#EXTINF:-1 tvg-id=668 tvg-name="TV 5 News" tvg-logo="http://103.27.48.83:3500/jtvimage/TV_5_News.png" tvg-language="Telugu" tvg-type="News" group-title="News", TV 5 News
+http://103.27.48.83:3500/live/high/668.m3u8
+
+#EXTINF:-1 tvg-id=670 tvg-name="6 TV" tvg-logo="http://103.27.48.83:3500/jtvimage/6_TV.png" tvg-language="Telugu" tvg-type="News" group-title="News", 6 TV
+http://103.27.48.83:3500/live/high/670.m3u8
+
+#EXTINF:-1 tvg-id=618 tvg-name="TV9 Telugu News" tvg-logo="http://103.27.48.83:3500/jtvimage/TV9_Telugu_News.png" tvg-language="Telugu" tvg-type="News" group-title="News", TV9 Telugu News
+http://103.27.48.83:3500/live/high/618.m3u8
+
+#EXTINF:-1 tvg-id=632 tvg-name="Sakshi tv" tvg-logo="http://103.27.48.83:3500/jtvimage/Sakshi_tv.png" tvg-language="Telugu" tvg-type="News" group-title="News", Sakshi tv
+http://103.27.48.83:3500/live/high/632.m3u8
+
+#EXTINF:-1 tvg-id=784 tvg-name="CVR News" tvg-logo="http://103.27.48.83:3500/jtvimage/CVR_News.png" tvg-language="Telugu" tvg-type="News" group-title="News", CVR News
+http://103.27.48.83:3500/live/high/784.m3u8
+
+#EXTINF:-1 tvg-id=790 tvg-name="I News" tvg-logo="http://103.27.48.83:3500/jtvimage/I_News.png" tvg-language="Telugu" tvg-type="News" group-title="News", I News
+http://103.27.48.83:3500/live/high/790.m3u8
+
+#EXTINF:-1 tvg-id=166 tvg-name="Cartoon Network Telugu" tvg-logo="http://103.27.48.83:3500/jtvimage/Cartoon_Network_Telugu.png" tvg-language="Telugu" tvg-type="Kids" group-title="Kids", Cartoon Network Telugu
+http://103.27.48.83:3500/live/high/166.m3u8
+
+#EXTINF:-1 tvg-id=543 tvg-name="Nick Telugu" tvg-logo="http://103.27.48.83:3500/jtvimage/Nick_Telugu.png" tvg-language="Telugu" tvg-type="Kids" group-title="Kids", Nick Telugu
+http://103.27.48.83:3500/live/high/543.m3u8
+
+#EXTINF:-1 tvg-id=576 tvg-name="Discovery Telugu" tvg-logo="http://103.27.48.83:3500/jtvimage/Discovery_Channel_Telugu.png" tvg-language="Telugu" tvg-type="Infotainment" group-title="Infotainment", Discovery Telugu
+http://103.27.48.83:3500/live/high/576.m3u8
+
+#EXTINF:-1 tvg-id=577 tvg-name="History TV18 HD Telugu" tvg-logo="http://103.27.48.83:3500/jtvimage/History_18_Telugu.png" tvg-language="Telugu" tvg-type="Infotainment" group-title="Infotainment", History TV18 HD Telugu
+http://103.27.48.83:3500/live/high/577.m3u8
+
+#EXTINF:-1 tvg-id="kushitv.in" tvg-name="KUSHI TV HD" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/6027.jpg" group-title="Kids",KUSHI TV HD
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/6027.m3u8
+
+#EXTINF:-1 tvg-id=874 tvg-name="Sony Yay Telugu" tvg-logo="http://103.27.48.83:3500/jtvimage/Sony_Yay_Telugu.png" tvg-language="Telugu" tvg-type="Kids" group-title="Kids", Sony Yay Telugu
+http://103.27.48.83:3500/live/high/874.m3u8
+
+#EXTINF:-1 tvg-id=1080 tvg-name="CN HD+ Telugu" tvg-logo="http://103.27.48.83:3500/jtvimage/CN_HD_Telugu.png" tvg-language="Telugu" tvg-type="Kids" group-title="Kids", CN HD+ Telugu
+http://103.27.48.83:3500/live/high/1080.m3u8
+
+#EXTINF:-1 tvg-id=1242 tvg-name="Sonic Telugu" tvg-logo="http://103.27.48.83:3500/jtvimage/Sonic_Telugu.png" tvg-language="Telugu" tvg-type="Kids" group-title="Kids", Sonic Telugu
+http://103.27.48.83:3500/live/high/1242.m3u8
+
+#EXTINF:-1 tvg-id=1883 tvg-name="Pogo Telugu" tvg-logo="http://103.27.48.83:3500/jtvimage/Pogo_Telugu.png" tvg-language="Telugu" tvg-type="Kids" group-title="Kids", Pogo Telugu
+http://103.27.48.83:3500/live/high/1883.m3u8
+
+
+#EXTINF:-1 tvg-id=598 tvg-name="Sri Venkateshwar Bhakti" tvg-logo="http://103.27.48.83:3500/jtvimage/Sri_Venkateshwar_Bhakti.png" tvg-language="Telugu" tvg-type="Devotional" group-title="Devotional", Sri Venkateshwar Bhakti
+http://103.27.48.83:3500/live/high/598.m3u8
+
+#EXTINF:-1 tvg-id=776 tvg-name="Bhakti TV" tvg-logo="http://103.27.48.83:3500/jtvimage/Bhakti_TV.png" tvg-language="Telugu" tvg-type="Devotional" group-title="Devotional", Bhakti TV
+http://103.27.48.83:3500/live/high/776.m3u8
+
+#EXTINF:-1 tvg-id=934 tvg-name="Divya Vani" tvg-logo="http://103.27.48.83:3500/jtvimage/Divya_Vani.png" tvg-language="Telugu" tvg-type="Devotional" group-title="Devotional", Divya Vani
+http://103.27.48.83:3500/live/high/934.m3u8
+
+#EXTINF:-1 tvg-id=955 tvg-name="Hindu Dharmam" tvg-logo="http://103.27.48.83:3500/jtvimage/Hindu_Dharmam.png" tvg-language="Telugu" tvg-type="Devotional" group-title="Devotional", Hindu Dharmam
+http://103.27.48.83:3500/live/high/955.m3u8
+
+#EXTINF:-1 tvg-id=964 tvg-name="Om Shanti" tvg-logo="http://103.27.48.83:3500/jtvimage/Om_Shanti.png" tvg-language="Hindi" tvg-type="Devotional" group-title="Devotional", Om Shanti
+http://103.27.48.83:3500/live/high/964.m3u8
+
+#EXTINF:-1 tvg-id=1212 tvg-name="Hare Krsna Pravachan" tvg-logo="http://103.27.48.83:3500/jtvimage/Hare_Krsna_Pravachan.png" tvg-language="Hindi" tvg-type="Devotional" group-title="Devotional", Hare Krsna Pravachan
+http://103.27.48.83:3500/live/high/1212.m3u8
+
+#EXTINF:-1 tvg-id=3087 tvg-name="Sai TV Telugu" tvg-logo="http://103.27.48.83:3500/jtvimage/Sai_TV_Telugu.png" tvg-language="Telugu" tvg-type="Devotional" group-title="Devotional", Sai TV Telugu
+http://103.27.48.83:3500/live/high/3087.m3u8
+
+#EXTINF:-1 tvg-id=835 tvg-name="Angel TV HD" tvg-logo="http://103.27.48.83:3500/jtvimage/Angel_TV_HD.png" tvg-language="Tamil" tvg-type="Devotional" group-title="Devotional", Angel TV HD
+http://103.27.48.83:3500/live/high/835.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="SUBHAVARTHA TV" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/9219.png" group-title="Devotional",SUBHAVARTHA TV
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/9230.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="DIVYA VANI TELUGU" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/6023.png" group-title="Devotional",DIVYA VANI TELUGU
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/6023.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="CALVARY TV" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/6022.png" group-title="Devotional",CALVARY TV
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/6022.m3u8
+
+#EXTINF:-1 tvg-id="1773" tvg-name="Sony Ten 4 HD Telugu" tvg-logo="http://103.27.48.83:3500/jtvimage/Ten_4_HD_Telugu.png" tvg-language="Telugu" tvg-type="Sports" group-title="Sports", Sony Ten 4 HD Telugu
+https://xzyvs.shop/sliv/master.m3u8?ch=ten4hd&id=2020589
+
+#EXTINF:-1 tvg-id=896 tvg-name="Sun TV HD" tvg-logo="http://103.27.48.83:3500/jtvimage/Sun_TV_HD.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Sun TV HD
+https://livestream10.sunnxt.com/DolbyVision/SunTV_HDR/SunTV_HDR_Endpoints/SunTV-HDR10-IN-index.m3u8
+
+#EXTINF:-1 tvg-id=894 tvg-name="KTV HD" tvg-logo="http://103.27.48.83:3500/jtvimage/KTV_HD.png" tvg-language="Tamil" tvg-type="Movies" group-title="Tamil", KTV HD
+http://103.27.48.83:3500/live/high/894.m3u8
+
+#EXTINF:-1 tvg-id=895 tvg-name="Sun Music HD" tvg-logo="http://103.27.48.83:3500/jtvimage/Sun_Music_HD.png" tvg-language="Tamil" tvg-type="Music" group-title="Tamil", Sun Music HD
+http://103.27.48.83:3500/live/high/895.m3u8
+
+#EXTINF:-1 tvg-id=429 tvg-name="Colors Tamil HD" tvg-logo="http://103.27.48.83:3500/jtvimage/Colors_Tamil_HD.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Colors Tamil HD
+http://103.27.48.83:3500/live/high/429.m3u8
+
+#EXTINF:-1 tvg-id=417 tvg-name="J Movies" tvg-logo="http://103.27.48.83:3500/jtvimage/J_Movies.png" tvg-language="Tamil" tvg-type="Movies" group-title="Tamil", J Movies
+http://103.27.48.83:3500/live/high/417.m3u8
+
+#EXTINF:-1 tvg-id=418 tvg-name="Jaya Plus" tvg-logo="http://103.27.48.83:3500/jtvimage/Jaya_Plus.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Jaya Plus
+http://103.27.48.83:3500/live/high/418.m3u8
+
+#EXTINF:-1 tvg-id=419 tvg-name="Jaya TV HD" tvg-logo="http://103.27.48.83:3500/jtvimage/Jaya_TV_HD.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Jaya TV HD
+http://103.27.48.83:3500/live/high/419.m3u8
+
+#EXTINF:-1 tvg-id=420 tvg-name="Jaya Max" tvg-logo="http://103.27.48.83:3500/jtvimage/Jaya_Max.png" tvg-language="Tamil" tvg-type="Music" group-title="Tamil", Jaya Max
+http://103.27.48.83:3500/live/high/420.m3u8
+
+#EXTINF:-1 tvg-id=705 tvg-name="Polimer TV" tvg-logo="http://103.27.48.83:3500/jtvimage/Polimer_TV.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Polimer TV
+http://103.27.48.83:3500/live/high/705.m3u8
+
+#EXTINF:-1 tvg-id=705 tvg-name="Zee tamil" tvg-logo="https://upload.wikimedia.org/wikipedia/ta/0/08/%E0%AE%9C%E0%AF%80_%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Zee Tamil HD
+https://xzyvs.shop/zee5/index.m3u8?id=0-9-zeetamil
+
+#EXTINF:-1 tvg-id="starvijay.in" tvg-name="STAR VIJAY 4K" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3385.jpeg" group-title="Tamil",STAR VIJAY HD
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3385.m3u8
+
+#EXTINF:-1 tvg-id="vijaysuper.in" tvg-name="STAR VIJAY SUPER 4K" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3395.jpeg" group-title="Tamil",STAR VIJAY SUPER
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3394.m3u8
+
+#EXTINF:-1 tvg-id=707 tvg-name="Raj TV" tvg-logo="http://103.27.48.83:3500/jtvimage/Raj_TV.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Raj TV
+http://103.27.48.83:3500/live/high/707.m3u8
+
+#EXTINF:-1 tvg-id="sunnews.in" tvg-name="SUN NEWS HD" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3437.png" group-title="Tamil",SUN NEWS HD
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3437.m3u8
+
+#EXTINF:-1 tvg-id=708 tvg-name="Makkal TV" tvg-logo="http://103.27.48.83:3500/jtvimage/Makkal_TV.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Makkal TV
+http://103.27.48.83:3500/live/high/708.m3u8
+
+#EXTINF:-1 tvg-id=709 tvg-name="Adithya TV" tvg-logo="http://103.27.48.83:3500/jtvimage/Adithya_TV.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Adithya TV
+http://103.27.48.83:3500/live/high/709.m3u8
+
+#EXTINF:-1 tvg-id=845 tvg-name="MK Music" tvg-logo="http://103.27.48.83:3500/jtvimage/MK_Music.png" tvg-language="Tamil" tvg-type="Music" group-title="Tamil", MK Music
+http://103.27.48.83:3500/live/high/845.m3u8
+
+#EXTINF:-1 tvg-id=847 tvg-name="MK TV" tvg-logo="http://103.27.48.83:3500/jtvimage/MK_TV.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", MK TV
+http://103.27.48.83:3500/live/high/847.m3u8
+
+#EXTINF:-1 tvg-id=857 tvg-name="Vendhar TV" tvg-logo="http://103.27.48.83:3500/jtvimage/Vendhar_TV.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Vendhar TV
+http://103.27.48.83:3500/live/high/857.m3u8
+
+#EXTINF:-1 tvg-id=726 tvg-name="DD5 Podhigai" tvg-logo="http://103.27.48.83:3500/jtvimage/DD5_Podhigai.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", DD5 Podhigai
+http://103.27.48.83:3500/live/high/726.m3u8
+
+#EXTINF:-1 tvg-id=727 tvg-name="Vasanth TV" tvg-logo="http://103.27.48.83:3500/jtvimage/Vasanth_TV.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Vasanth TV
+http://103.27.48.83:3500/live/high/727.m3u8
+
+#EXTINF:-1 tvg-id="polimernews.in" tvg-name="POLIMER NEWS" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3448.jpeg" group-title="Tamil",POLIMER NEWS
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3448.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="NEWS 18 TAMIL" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3444.jpg" group-title="Tamil",NEWS 18 TAMIL
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3444.m3u8
+
+#EXTINF:-1 tvg-id="newsj.in" tvg-name="NEWS J" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3442.jpeg" group-title="Tamil",NEWS J
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3442.m3u8
+
+#EXTINF:-1 tvg-id="kalaignartv.in" tvg-name="KALAIGNAR TV NEWS HD" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3449.jpeg" group-title="Tamil",KALAIGNAR TV NEWS 
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3449.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="JOTHI TV" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/71611.jpeg" group-title="Devotional",JOTHI TV
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/474937.m3u8
+
+#EXTINF:-1 tvg-id="chuttitv.in" tvg-name="CHUTTI TV" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3484.jpeg" group-title="Kids",CHUTTI TV
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3484.m3u8
+
+#EXTINF:-1 tvg-id="starsports1.in" tvg-name="STAR SPORTS 1" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/780.png" group-title="Sports",STAR SPORTS 1
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/780.m3u8
+
+#EXTINF:-1 tvg-id="sonyten1.in" tvg-name="SONY TEN 1 4K" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/777.png" group-title="Sports",SONY TEN 1 
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/777.m3u8
+
+#EXTINF:-1 tvg-id="sonyten2.in" tvg-name="SONY TEN 2 4K" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/778.png" group-title="Sports",SONY TEN 2 
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/778.m3u8
+
+#EXTINF:-1 tvg-id="sonyten3.in" tvg-name="SONY TEN 3 4K" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/779.png" group-title="Sports",SONY TEN 3 
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/779.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TEN SPORTS" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/1143.png" group-title="Sports",TEN SPORTS
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/1143.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="ANIMAL PLANET TAMIL" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3402.png" group-title="Infotainment",ANIMAL PLANET TAMIL
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3402.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="NATIONAL GEOGRAPHIC TAMIL" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3403.png" group-title="Infotainment",NATIONAL GEOGRAPHIC TAMIL
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3403.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="NAT GEO WILD TAMIL" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3404.png" group-title="Infotainment",NAT GEO WILD TAMIL
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3404.m3u8
+
+#EXTINF:-1 tvg-id="sonybbcearth.in" tvg-name="SONY BBC EARTH TAMIL" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3405.jpeg" group-title="Infotainment",SONY BBC EARTH TAMIL
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3405.m3u8
+
+#EXTINF:-1 tvg-id="historytv18.in" tvg-name="HISTORY TV 18 TAMIL" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3406.jpeg" group-title="Infotainment",HISTORY TV 18 TAMIL
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3406.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="DISCOVERY WORLD TAMIL" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3408.png" group-title="Infotainment",DISCOVERY WORLD TAMIL
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3408.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="VCN Telugu" tvg-logo="https://vcarenetwork.com/content/images/thumbs/0000432_vcn-broch_1480.jpeg" group-title="Local TV", VCN
+https://vvsolutions-server11.in/vcnentertainment_42/video.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="PCN Telugu" tvg-logo="https://images.squarespace-cdn.com/content/v" group-title="Local TV", PCN 
+https://amigofx.com:1936/pcnhd/pcnhd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="kvr Telugu" tvg-logo="https://images.squarespace-cdn.com/content/v" group-title="Local TV", KBR
+https://vvsolution.in/hls/jvrnews_623.m3u8
+
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TELUGU MOVIES 2025 (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/72063.png" group-title="Local TV",TELUGU MOVIES 2025 (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/475390.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TELUGU MOVIES 2024 (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/72064.png" group-title="Local TV",TELUGU MOVIES 2024 (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/475391.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TELUGU MOVIES 2020 - 2023 (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/72065.png" group-title="Local TV",TELUGU MOVIES 2020 - 2023 (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/475392.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TELUGU BOX OFFICE (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/72066.png" group-title="Local TV",TELUGU BOX OFFICE (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/475393.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TELUGU OLD COLLECTION (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/72067.png" group-title="Local TV",TELUGU OLD COLLECTION (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/475394.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TELUGU ALL TIME HIT MOVIES (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/71583.png" group-title="Local TV",TELUGU ALL TIME HIT MOVIES (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/474909.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TELUGU DUBBED MOVIES (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/71584.png" group-title="Local TV",TELUGU DUBBED MOVIES (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/474910.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TELUGU ACTION MOVIES (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/71585.png" group-title="Local TV",TELUGU ACTION MOVIES (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/474911.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TELUGU COMEDY MOVIES (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/71586.png" group-title="Local TV",TELUGU COMEDY MOVIES (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/474912.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TELUGU CRIME MOVIES (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/71587.png" group-title="Local TV",TELUGU CRIME MOVIES (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/474913.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TELUGU ROMANTIC MOVIES (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/71588.png" group-title="Local TV",TELUGU ROMANTIC MOVIES (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/474914.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TELUGU SUSPENCEFUL MOVIES (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/71589.png" group-title="Local TV",TELUGU SUSPENCEFUL MOVIES (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/474915.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TAMIL MOVIES 2025 (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/72145.png" group-title="Local TV",TAMIL MOVIES 2025 (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/475474.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TAMIL MOVIES 2024 (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/72146.png" group-title="Local TV",TAMIL MOVIES 2024 (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/475475.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TAMIL MOVIES 2020 - 2023 (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/72147.png" group-title="Local TV",TAMIL MOVIES 2020 - 2023 (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/475476.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TAMIL BOX OFFICE (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/72148.png" group-title="Local TV",TAMIL BOX OFFICE (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/475477.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TAMIL OLD COLLECTION (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/72149.png" group-title="Local TV",TAMIL OLD COLLECTION (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/475478.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TAMIL ALL TIME HIT MOVIES (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3607.png" group-title="Local TV",TAMIL ALL TIME HIT MOVIES (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3607.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TAMIL DUBBED MOVIES (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3608.png" group-title="Local TV",TAMIL DUBBED MOVIES (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3608.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TAMIL ACTION MOVIES (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3609.png" group-title="Local TV",TAMIL ACTION MOVIES (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3609.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TAMIL COMEDY MOVIES (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3610.png" group-title="Local TV",TAMIL COMEDY MOVIES (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3610.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TAMIL CRIME MOVIES (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3611.png" group-title="Local TV",TAMIL CRIME MOVIES (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3611.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TAMIL ROMANTIC MOVIES (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3613.png" group-title="Local TV",TAMIL ROMANTIC MOVIES (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3613.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TAMIL SUSPENCEFUL MOVIES (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3614.png" group-title="Local TV",TAMIL SUSPENCEFUL MOVIES (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3614.m3u8
+
+#EXTINF:-1 tvg-id="Default" tvg-name="TAMIL THRILLER MOVIES (4K)" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3612.png" group-title="Local TV",TAMIL THRILLER MOVIES (4K)
+https://lucky-boat-55d7.aayushmansinghrajpurohit95.workers.dev/3612.m3u8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
